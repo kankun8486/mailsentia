@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MailSentia – AI Communication Studio</title>
+<style>
+  body{font-family:Arial,Helvetica,sans-serif;background:#F5F8FC;color:#1F2A44;margin:0;padding:48px 16px;line-height:1.65;text-align:center}
+  main{max-width:640px;margin:0 auto;background:#fff;border:1px solid #D8E4F2;border-radius:16px;padding:40px 36px}
+  h1{color:#071D49;font-size:28px;margin:0 0 6px}
+  .tag{color:#0877D9;font-weight:700;margin-bottom:16px}
+  a{color:#0877D9}
+  .foot{color:#64748B;font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+  <h1>MailSentia</h1>
+  <div class="tag">Intelligent communication. Complete control.</div>
+  <p>MailSentia – AI Communication Studio is a desktop application by EduCV that helps you manage contacts (CRM) and run email outreach from your own email accounts: connect your mailbox, import your contact list, compose with AI assistance, schedule campaigns, and track replies — all from one app, with your data stored on your own computer.</p>
+  <p><a href="privacy.html">Privacy Policy</a></p>
+  <div class="foot">© EduCV · Contact: ngoc.educv@gmail.com</div>
+</main>
+</body>
+</html>
